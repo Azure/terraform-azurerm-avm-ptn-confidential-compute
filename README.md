@@ -500,13 +500,13 @@ The following Modules are called:
 
 Source: Azure/avm-res-compute-virtualmachine/azurerm//modules/backup
 
-Version: 0.22.0
+Version: 0.22.1
 
 ### <a name="module_virtual_machine"></a> [virtual\_machine](#module\_virtual\_machine)
 
 Source: Azure/avm-res-compute-virtualmachine/azurerm
 
-Version: 0.22.0
+Version: 0.22.1
 
 <!-- markdownlint-disable-next-line MD041 -->
 ## Data Collection

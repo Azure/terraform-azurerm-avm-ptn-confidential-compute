@@ -2,7 +2,7 @@ data "azapi_client_config" "current" {}
 
 module "virtual_machine" {
   source   = "Azure/avm-res-compute-virtualmachine/azurerm"
-  version  = "0.22.0"
+  version  = "0.22.1"
   for_each = local.confidential_virtual_machines
 
   location            = each.value.location
@@ -113,7 +113,7 @@ resource "azapi_resource" "data_disk" {
 
 module "backup" {
   source   = "Azure/avm-res-compute-virtualmachine/azurerm//modules/backup"
-  version  = "0.22.0"
+  version  = "0.22.1"
   for_each = local.backup_configurations
 
   recovery_vault_resource_id    = provider::azapi::parse_resource_id("Microsoft.RecoveryServices/vaults/backupPolicies", each.value.backup_policy_resource_id).parent_id
